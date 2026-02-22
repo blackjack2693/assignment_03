@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+data/
+generated_images/
+generated_images_clamped/
+generated_images_custom/
+generated_images_custom_flowers/
+images/
+wandb/
+models/
